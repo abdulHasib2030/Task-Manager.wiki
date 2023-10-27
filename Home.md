@@ -1,5 +1,7 @@
-**# Task Manager**
+       Task Manager
+
 Project Overview
+
 The Task Manager project is a web-based application that allows users to register, log in, and manage their tasks. Users can create tasks, attach multiple images to tasks, edit task details, mark tasks as complete, and search for tasks based on various criteria. Additionally, users can filter tasks by created date, due date, priority, and completion status. The project will be developed using the Django web framework.
 
 Project Features
